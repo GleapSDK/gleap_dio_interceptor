@@ -15,19 +15,6 @@ dependencies:
   gleap_dio_interceptor: "^2.0.0"
 ```
 
-**Flutter v2 Support**
-
-If you are using Flutter < v3, please import the gleap_sdk as shown below:
-
-```dart
-dependencies:
-  gleap_dio_interceptor:
-    git:
-      url: https://github.com/GleapSDK/gleap_dio_interceptor.git
-      ref: flutter-v2
-
-```
-
 Version 2.0 requires `gleap_sdk` 19.0.0 or newer and `dio` 5.2.0 or newer.
 
 ```dart
